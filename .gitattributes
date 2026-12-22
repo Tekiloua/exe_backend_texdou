@@ -1,3 +1,0 @@
-backend.zip filter=lfs diff=lfs merge=lfs -text
-backend_launcher.zip filter=lfs diff=lfs merge=lfs -text
-backend_exe filter=lfs diff=lfs merge=lfs -text
